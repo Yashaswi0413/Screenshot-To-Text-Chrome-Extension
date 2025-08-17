@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Screenshot to Text",
+  "version": "1.0",
+  "description": "Take a screenshot of text and extract it using OCR",
+  "permissions": ["tabs", "activeTab", "scripting","clipboardWrite"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icon.png",
+      "48": "icon.png",
+      "128": "icon.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+ "content_scripts": [
+  {
+    "matches": ["<all_urls>"],
+    "js": ["libs/tesseract.min.js", "content.js"],
+      "run_at": "document_idle" ,
+       "type": "module"
+  }]
+}
