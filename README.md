@@ -8,7 +8,7 @@ A lightweight Chrome extension that lets you capture a screenshot and instantly 
 
 ⚡ Installation
 Clone this repository:
-git clone https://github.com/yourusername/screenshot-to-text-extension.git
+https://github.com/Yashaswi0413/Screenshot-To-Text-Chrome-Extension/tree/main
 Open Chrome → Go to chrome://extensions/.
 Enable Developer Mode (top-right corner).
 Click Load unpacked and select the project folder.
